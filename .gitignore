@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+venv/
+.venv/
+env/
+
+# Project runtime output (regenerated on each run)
+data/*.csv
+data/*.db
+logs/*.log
+output/*.txt
+output/*.html
+output/charts/*.png
+
+# Keep folder structure in git even though contents are ignored
+!data/.gitkeep
+!logs/.gitkeep
+!output/.gitkeep
+!output/charts/.gitkeep
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+*.swp

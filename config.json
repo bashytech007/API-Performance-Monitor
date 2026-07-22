@@ -1,0 +1,41 @@
+{
+  "apis": [
+    {
+      "name": "Posts API",
+      "url": "https://jsonplaceholder.typicode.com/posts"
+    },
+    {
+      "name": "Users API",
+      "url": "https://jsonplaceholder.typicode.com/users"
+    },
+    {
+      "name": "Comments API",
+      "url": "https://jsonplaceholder.typicode.com/comments"
+    },
+    {
+      "name": "Products API",
+      "url": "https://dummyjson.com/products"
+    },
+    {
+      "name": "GitHub API",
+      "url": "https://api.github.com"
+    }
+  ],
+  "timeout_seconds": 5,
+  "monitoring_interval_seconds": 30,
+  "number_of_cycles": 5,
+  "alert_response_time_threshold_seconds": 1.0,
+  "alert_expected_status_code": 200,
+  "max_worker_threads": 5,
+  "output": {
+    "data_folder": "data",
+    "logs_folder": "logs",
+    "output_folder": "output",
+    "charts_folder": "output/charts",
+    "csv_file": "data/api_metrics.csv",
+    "sqlite_file": "data/api_monitor.db",
+    "log_file": "logs/api_monitor.log",
+    "report_txt_file": "output/report.txt",
+    "report_html_file": "output/report.html"
+  }
+}
